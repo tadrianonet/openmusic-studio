@@ -1,0 +1,40 @@
+# Generated music, personal data, and downloaded weights
+data/
+checkpoints/
+gradio_outputs/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.aiff
+*.safetensors
+*.ckpt
+*.gguf
+*.onnx
+*.pt
+*.pth
+
+# Python environments and the pinned ACE-Step checkout
+.venv/
+venv/
+engines/acestep/upstream/
+
+# Caches and secrets
+.cache/
+**/.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+.next/
+dist/
+out/
+
+.DS_Store

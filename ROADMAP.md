@@ -1,0 +1,13 @@
+# Roadmap
+- [x] Diagnóstico inicial ARM64, memória, armazenamento e ferramentas.
+- [x] Consulta inicial da documentação oficial do ACE-Step.
+- [ ] Fase 0: concluir investigação de todos os modelos, licenças e runtimes.
+- [ ] Fase 1: monorepo completo, FastAPI, Next.js, SQLAlchemy/Alembic e testes.
+  - [x] Fila SQLite WAL e eventos transacionais (fundação parcial).
+  - [x] Exportação real MP3/WAV com FFmpeg, preservando originais.
+- [ ] Fase 2 prioritária: instalar ACE-Step e gerar 30 s reais; medir e validar offline.
+- [ ] Fase 3: interface, API, worker, player, biblioteca e SSE.
+- [ ] Fase 4: letras locais com Ollama.
+- [ ] Fase 5: referências, Demucs, Whisper, editor e masterização.
+- [ ] Fase 6: Reels e vídeo.
+- [ ] Fase 7: aceitação completa, benchmark e preparação open source.
